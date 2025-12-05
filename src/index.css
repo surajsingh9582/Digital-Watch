@@ -1,0 +1,17 @@
+.chea{
+    background-image: url("./assets/cha.jpg");
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    font-size: 10rem;
+}
+@media (max-width: 645px) {
+    h1{
+        font-size: 5rem;
+    }
+}
